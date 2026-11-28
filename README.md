@@ -18,8 +18,8 @@ Atualmente, estou focado em aprimorar os meus conhecimentos em **Desenvolvimento
 
 ### 🎓 Formação Académica & Certificações
 
-- **Bacharelado em Ciência da Computação** — UFRPE
-- **Técnico em Informática Integrado ao Ensino Médio** — IFPE
+- **Bacharelado em Ciência da Computação (Em Andamento)** — UFRPE
+- **Técnico em Informática Integrado ao Ensino Médio (Concluído)** — IFPE
 - 📜 *Oficina: Desmistificando o Java — Criação de APIs RESTful com Spring Boot* (IFPE)
 - 📜 *Minicurso: Como Criar um ChatBot do Zero* (IFPE)
 
