@@ -28,6 +28,7 @@ Atualmente, estou focado em aprimorar os meus conhecimentos em **Desenvolvimento
 ### 📌 Destaques & Repositórios Principais
 
 - 🔹 **[AED-1](https://github.com/josealmeidatech/AED-1-Segunda-VA):** Implementações em C desenvolvidas para a disciplina de Algoritmos e Estruturas de Dados 1 (UFAPE).
+- 🔹 **[AED-2](https://github.com/josealmeidatech/AED-2):** Implementações em C desenvolvidas para a disciplina de Algoritmos e Estruturas de Dados 2 (UFAPE).
 - 🏋️‍♂️ **[Sistema de Gestão de Academia](https://github.com/josealmeidatech/academia):** Aplicação Web Full-Stack para gerenciamento de rotinas de treino e alunos.  
   - **Back-end:** Java, Spring Boot, PostgreSQL, REST API  
   - **Front-end:** React.js, JavaScript, Tailwind CSS  
